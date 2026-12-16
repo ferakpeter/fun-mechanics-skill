@@ -1,82 +1,152 @@
 # Research notes
 
-The sources behind the six principles, and what each one says. Most near-miss evidence
-comes from studies; the game-specific studies are small.
+The evidence behind the six principles, and where it is weak. Much of the near-miss and
+illusion-of-control evidence comes from casino gaming and lottery tasks, not video games.
+The video-game studies test one game each, so treat them as reasons to run a playtest, not
+as proof.
+
+## Sabotage test: what survives
+
+Each principle was turned into an assumption that could fail, then inverted or pushed to an
+extreme and checked against published studies. This is a literature check, not an
+experiment on a game.
+
+| Principle | Sabotage | Result | What the skill does about it |
+|---|---|---|---|
+| Simple rules | Make competence the only goal: easy, lopsided wins | **Weakened.** Closer games were enjoyed more than lopsided wins, although lopsided wins felt more competent | Simple rules, uncertain outcomes |
+| Illusion of control | Offer a choice that changes nothing | **Fails as an illusion.** In 17 experiments, choice rarely raised the expected odds unless it really changed them | Only real choices count |
+| Frequency | Keep adding rewards and choices | **Unproven.** No study found here sets an ideal cadence | Loop periods are starting points to tune |
+| Short odds | Turn feedback up to the extreme | **Breaks.** No juice and extreme juice both did worse than medium and high | Clear, graded feedback with a ceiling |
+| Near wins | Stage near misses, or repeat them | **Contested.** They raise the reported urge to play, and frustration; effects on actual persistence often fail to replicate | Real ones only, pointing at something to improve |
+| Size of winnings | Widen the gap between small and big rewards | **Breaks.** Players preferred fixed rewards once the variable range grew too wide | The jackpot sits on top of dependable rewards |
 
 ## Motivation: Self-Determination Theory
 
-Ryan, Rigby and Przybylski (2006), "The Motivational Pull of Video Games", found that
-enjoyment and well-being after play follow how much a game satisfies three needs:
-competence, autonomy and relatedness. Their measure is the Player Experience of Need
-Satisfaction (PENS). Tyack and Mekler (2024) warn that many games studies cite the theory
-loosely.
+Ryan, Rigby and Przybylski (2006), "The Motivational Pull of Video Games", link enjoyment
+and well-being after play to how much a game satisfies three needs: competence, autonomy
+and relatedness. The related measure is the Player Experience of Need Satisfaction (PENS).
+Tyack and Mekler (2024) reviewed 259 papers and found that most apply the theory
+superficially.
 
-- Simple rules and fast feedback feed competence.
-- Real choice at the moment of chance feeds autonomy.
-- Shared rewards and visible team moments feed relatedness.
+- Simple rules and clear feedback can feed competence.
+- Real choice at the moment of chance can feed autonomy.
+- Shared rewards and visible team moments can feed relatedness.
+
+These three links are this skill's reading of the theory, not findings of the papers.
+
+Against it:
+
+- Abuhamdeh, Csikszentmihalyi and Jalal (2015): uncertain outcomes were more enjoyable,
+  through suspense, even when lopsided wins felt more competent.
+- Cutting and colleagues (2023, n = 311) and Deterding and Cutting (2023, n = 309): the
+  balance of difficulty and skill did not measurably change engagement. A "perfect"
+  difficulty curve is not a guarantee of fun.
+- Deci, Koestner and Ryan (1999), 128 studies: expected, tangible rewards reduced the free
+  choice to carry on with a task, and positive feedback increased it. Those were mostly
+  rewards from outside the task, so applying this to in-game loot is an inference. The size
+  of the effect is still argued over.
 
 Sources:
 - https://link.springer.com/article/10.1007/s11031-006-9051-8
 - https://selfdeterminationtheory.org/player-experience-of-needs-satisfaction-pens/
 - https://arxiv.org/html/2405.12639v1
+- https://doi.org/10.1007/s11031-014-9425-2
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9890114/
+- https://doi.org/10.1145/3611065
+- https://pubmed.ncbi.nlm.nih.gov/10589297/
+
+## Choice and control
+
+- Klusowski, Small and Simmons (2021), 17 experiments, N = 10,825: choice rarely made people
+  feel likelier to win unless it did make them likelier to win. This contradicts the classic
+  lottery-ticket finding (Langer, 1975).
+- Choice overload is not a law. Scheibehenne, Greifeneder and Todd (2010) found a mean effect
+  near zero across 50 experiments, with large differences between them. Offer a few options
+  because they are quick to compare, not because more is always worse.
+
+Sources:
+- https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/36-Klusowski-Small-Simmons-2021.pdf
+- https://edoc.unibas.ch/20586
 
 ## Variable rewards and near misses
 
-- Variable reward schedules are preferred to fixed ones with the same mean, except when the
-  variable range grows too wide (Princeton technical report, 2012).
-- Near misses are more arousing than losses, by heart rate and self-report. In a Candy Crush study, near misses raised the urge to keep playing and the frustration.
-- In one video-game experiment, near misses read as boring next to a big win: a near miss
-  that is staged, not earned, does not reliably motivate.
-- Critics hold that random near misses are reinforcement whether or not money is
-  involved. The moderate view: in games of skill a near miss is useful feedback, and it
-  should come out of a balanced difficulty curve, not a placed symbol.
+- Kao (2012), a Princeton master's thesis with 1,459 online participants: rewards of 5 to 15
+  points were chosen over a fixed 10. The preference vanished when rewards were spread
+  evenly from 0 to 20, and reversed when they were either 0 or 20, or 0 or 50.
+- Clark and colleagues (2009), on a simplified slot machine: near misses were less pleasant
+  than full misses but raised the desire to play, only when the player had set up the bet.
+- Larche, Musielak and Dixon (2017), 60 Candy Crush players: near misses were more arousing
+  than other losses by heart rate and self-report, though not by skin conductance. They
+  were the most frustrating outcome and gave the strongest urge to continue. The study
+  measured the urge, not whether players carried on.
+- Pisklak, Yong and Spetch (2020) reviewed the slot-machine evidence, found it inconsistent,
+  and found no effect on persistence in their own tests with pigeons and people.
+- A study of 40 people in a cycling video game (published online in 2019) found narrow losses
+  more boring and less exciting than big wins. That compares a loss with a win, so it does
+  not show whether a near miss beats an ordinary loss.
+- Critics of exploitative design call the near miss an illusory reward when it is paired with
+  random payouts, and argue that the harm does not depend on the business model.
+
+This skill's position is a design judgement: in a game of skill a true near miss is useful
+feedback, and a staged one is deception. No study was found here that tests whether pity
+timers make a game more fun; they are included to limit bad streaks.
 
 Sources:
 - https://www.cs.princeton.edu/techreports/2012/931.pdf
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC2658737/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC5445157/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7214505/
 - https://link.springer.com/article/10.1007/s11469-019-00070-9
-- https://link.springer.com/article/10.1007/s10899-016-9633-7
 - https://www.gamedeveloper.com/design/exploitative-game-design-beyond-the-f2p-debate
-- https://medium.com/design-bootcamp/the-near-miss-effect-and-almost-winning-mechanics-378de92f88a8
 
 ## Frequency: the reward cadence of the survivors genre
 
-Vampire Survivors gives a reward about every 23 seconds; level-ups and chest openings are
-its peak moments. Writers compare it and Balatro to slot machines. Researchers credit its
-pull to competence and autonomy, the sense of power and of freedom. Critics, among them
-Dodge Roll's co-founder, worry that the slot-machine feel pushes the genre to shallow
-design.
+One analyst estimates that Vampire Survivors can give an upgrade about every 23 seconds. That
+is the number of upgrade tiers spread over a 30-minute run, not a measurement of play. The
+same analyst compares its chests to slot machines. Dave Crooks, co-founder of Dodge Roll,
+makes the same comparison and worries that the genre is turning "cash-grabby" (interview with
+Polygon, reported by Kotaku). One popular game shows that a fast cadence can work, not that it
+is the cause of the fun.
 
-Sources:
+Source:
 - https://jboger.substack.com/p/the-secret-sauce-of-vampire-survivors
-- https://techxplore.com/news/2023-04-vampire-survivors-gambling-psychology-bafta-winning.pdf
-- https://kotaku.com/enter-the-gungeon-balatro-vampire-survivors-roguelikes-gambling-dodge-roll-cash-grab-2000690804
-- https://benjaminglover.substack.com/p/how-a-game-rife-with-gambling-mechanics
 
 ## Pacing: build-up, peak, relax
 
 Valve's AI Director in Left 4 Dead tracks each survivor's intensity and cycles through
-build-up, peak and relax. Mobs spawn only in build-up. Valve's GDC 2009 talk lists
-dramatic anticipation, structured unpredictability and adaptive dramatic pacing as core.
+build-up, peak and relax. The full threat runs through build-up and for 3 to 5 seconds after
+the peak. The relax period lasts 30 to 45 seconds, or until the team has moved far enough on,
+and has no mobs. Bosses ignore the cycle. The Director changes the pacing, not the
+difficulty. This is strong practice from a shipped game, not a controlled test.
 
 Sources:
 - https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf
 - https://cdn.fastly.steamstatic.com/apps/valve/2009/GDC2009_ReplayableCooperativeGameDesign_Left4Dead.pdf
-- https://developer.valvesoftware.com/wiki/L4D2_Director_Scripts
 
 ## Short odds: game feel
 
-Jonasson and Purho's talk "Juice it or lose it" (2012) turns a plain Breakout clone into an
-exciting one with flash, shake, particles and sound alone. Hit-stop is a freeze of a few
-frames, 50 to 100 ms, on contact. Feedback works best in tiers, small, medium and large, with
-settings for shake and flashing.
+- Jonasson and Purho's talk "Juice it or lose it" (2012) shows the craft on a plain Breakout
+  clone. Pichlmair and Johansen survey game-feel techniques, hit-stop among them.
+- Kao (2020, N = 3,018): an action RPG with no juice or extreme juice gave less play time,
+  enjoyment, motivation and performance than one with medium or high juice.
+- Kao and colleagues (2024, n = 1,699): feedback tied to success raised curiosity and
+  competence. Amplified feedback lowered them, perhaps because it hid cause and effect.
+- 100 ms is a ceiling, not a target. Delay can hurt aiming at fast targets from about 50 ms,
+  while slower targets tolerate about 150 ms (work cited by Liu and colleagues, 2021).
+- There is no agreed length for hit-stop. In one small study (about 16 players, in VR)
+  comfortable hit-stops averaged 0.37 to 0.39 seconds and turned unpleasant near 0.55. Tune it
+  to the pace of the game.
 
 Sources:
-- https://en.wikipedia.org/wiki/Game_feel
+- https://www.youtube.com/watch?v=Fy0aCDmgnxg
 - https://arxiv.org/pdf/2011.09201
-- https://gamedeveloper.com/design/6-mistakes-that-ll-drain-the-juice-out-of-your-game
+- https://doi.org/10.1016/j.entcom.2020.100359
+- https://doi.org/10.1145/3613904.3642656
+- https://web.cs.wpi.edu/~claypool/papers/csgo-net-local-21/paper.pdf
+- https://scitepress.org/publishedPapers/2024/124614/pdf/index.html
 
 ## The source principles
 
-The six principles summary: simple rules, illusion of control,
-frequency of the game, short odds, near wins and size of winnings. This skill keeps the
-emotion of each and drops the deception; see the guardrails in `SKILL.md`.
+The six principles are simple rules, illusion of control, frequency of the game, short odds,
+near wins and size of winnings. This skill keeps the emotion of each and drops the deception;
+see the guardrails in `SKILL.md`.

@@ -1,8 +1,9 @@
 # fun-mechanics
 
 A Claude Code skill that audits a game's reward loops, pacing and feedback against six
-principles, and ranks what to change. It keeps each
-principle's emotion and replaces the deception with skill and choice.
+principles, and ranks what to change. It keeps each principle's emotion and replaces the
+deception with skill and choice. The principles are design heuristics; the evidence for and
+against them is in `skills/fun-mechanics/references/research.md`.
 
 | Principle | Emotion | Honest mechanic |
 |---|---|---|
@@ -11,7 +12,7 @@ principle's emotion and replaces the deception with skill and choice.
 | Frequency | momentum | nested loops, with build-up, peak and relax |
 | Short odds | suspense | feedback in under 100 ms, risks resolved in seconds |
 | Near wins | hope | true progress shown, close calls called out, pity timers |
-| Size of winnings | the jackpot | rare run-changing rewards that grow with the risk |
+| Size of winnings | the jackpot | rare run-changing rewards on top of dependable ones |
 
 ## Install
 

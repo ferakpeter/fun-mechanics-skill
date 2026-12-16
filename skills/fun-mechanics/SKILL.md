@@ -5,14 +5,15 @@ description: Audit a game against six reward-psychology principles (simple rules
 
 # Fun mechanics
 
-Six principles explain why a slot machine is hard to walk away from. Each one names a real
-emotion: mastery, agency, momentum, suspense, hope and the jackpot. A game can give players
-the same emotions honestly, from skill and choice, without the deception or compulsion.
-This skill turns the principles into mechanics, audits a game against them and ranks
-what to change.
+Six principles are often used to explain why a slot machine is hard to walk away from. Each
+one aims at a real emotion: mastery, agency, momentum, suspense, hope and the thrill of the
+jackpot. A game can give players the same emotions honestly, from skill and choice, without
+the deception or compulsion. This skill turns the principles into mechanics, audits a game
+against them and ranks what to change.
 
-The background, with sources, is in `references/research.md`. Read it when a proposal
-needs a reason.
+The principles are design heuristics, not laws. `references/research.md` has the sources and
+shows where the evidence is weak or contested. Read it before you use research to justify a
+proposal.
 
 ## The six principles as mechanics
 
@@ -30,6 +31,8 @@ mechanic that gives that emotion, and the line not to cross.
     holds, what killed them, their best run. Real history and real forecasts, never
     invented patterns.
   - Every number on screen answers a decision the player makes.
+  - Keep the rules simple and the outcome uncertain. An easy, lopsided win feels competent
+    but tends to be less fun than a close one.
 - **Line:** never show history that implies a pattern in independent random draws.
 
 ### 2. Illusion of control becomes real control
@@ -38,7 +41,8 @@ mechanic that gives that emotion, and the line not to cross.
 - **Emotion:** agency, "my choice made this happen."
 - **Mechanics:**
   - Give the player the choice at the moment of chance: pick one of three rewards, reroll
-    at a price, choose which door, which chest, which risk.
+    at a price, choose which door, which chest, which risk. Keep the options few, and
+    different enough to matter.
   - Let skill change the odds visibly: a well-timed action raises the chance of a better
     result, and the game says so.
   - Make the player perform the reveal: hold to open, crack the case. A ritual tied to a
@@ -49,10 +53,11 @@ mechanic that gives that emotion, and the line not to cross.
 ### 3. Frequency: short loops, with rests between them
 
 - **Casino:** rounds that follow at once; auto-play, banned in places.
-- **Emotion:** momentum, flow. The mood shifts fast and stays up.
+- **Emotion:** momentum, flow. There is always a next thing.
 - **Mechanics:**
   - Nest loops: a reward every few seconds (kills, pickups), a choice every minute
-    (shop, level, find), a goal every few minutes (a boss, a site, a wave milestone).
+    (shop, level, find), a goal every few minutes (a boss, a site, a wave milestone). These
+    periods are starting points; tune them by playtest.
   - Pace in build-up, peak and relax (Valve's AI Director). Rest is part of the rhythm and
     makes the next peak land.
   - Remove dead time: waits, walking with nothing to decide, menus between rounds.
@@ -64,25 +69,28 @@ mechanic that gives that emotion, and the line not to cross.
 - **Casino:** scratch cards and slots, where the result comes seconds after the bet.
 - **Emotion:** suspense resolved quickly. Cause and effect feel tight.
 - **Mechanics:**
-  - Every action answers in under 100 ms: hit flash, sound, number, hit-stop, shake
-    ("game feel", "juice"), scaled to how big the event was.
+  - Every action starts to answer in under 100 ms, and faster still in games of fast aim:
+    hit flash, sound, number, hit-stop, shake ("game feel", "juice").
+  - Scale the feedback to how big the event was, and tie the strongest to success. Too much
+    can be as bad as none: it can hide what caused what.
   - A risk taken is resolved within seconds: the search finishes, the chest opens, the
     shot lands.
   - Delay only to build a reveal (a short drumroll before a rare drop), never to stall.
-- **Line:** none beyond the others; fast feedback is plain good design.
+- **Line:** never dress up a loss as a win, and give players settings to turn down shake and
+  flashing.
 
 ### 5. Near wins: show how close it was, truthfully
 
 - **Casino:** reels that stop one symbol from the jackpot, placed there on purpose.
 - **Emotion:** hope. "Next time."
 - **Mechanics:**
-  - Show progress to the next tier: a meter one kill from full, a site's best roll that
-    nearly reached the next rarity, a boss on its last sliver, the wave they nearly
-    survived.
+  - Show progress to the next tier: a meter one kill from full, a site one search from its
+    next tier, a boss on its last sliver, the wave they nearly survived.
+  - Say what would have closed the gap. A near miss also frustrates, so it needs a next step.
   - Close calls the player lived through: a clutch revive, a kill on 1 HP, a base saved at
     5%. Call them out; they are the stories players retell.
   - Pity timers and bad-luck protection: a streak of poor finds raises the odds of a good
-    one, so hope is rewarded in the end.
+    one, so a bad run has an end. Any odds shown include the raise.
 - **Line:** a near win must be real. Never stage a fake "almost" in a random draw. In a
   game of skill a near miss is feedback that points at improvement.
 
@@ -91,6 +99,8 @@ mechanic that gives that emotion, and the line not to cross.
 - **Casino:** a small bet against a huge prize.
 - **Emotion:** the dream of the big one; risk taken for it.
 - **Mechanics:**
+  - Put the jackpot on top of dependable rewards, never in their place. When half the draws or
+    more gave nothing, players in one study preferred a fixed reward.
   - A rare outcome that changes a run: a legendary, an evolution, a build that snowballs.
     Players remember the run where it happened.
   - The size of the reward grows with the risk chosen: far, guarded, noisy, timed. Let the
@@ -103,7 +113,8 @@ mechanic that gives that emotion, and the line not to cross.
 
 Apply them to every proposal:
 
-1. **Honest odds.** Every random draw shown is the real draw. No fake near misses.
+1. **Honest odds.** Every random draw shown is the real draw, and any odds shown are the real
+   odds. No fake near misses.
 2. **Skill and choice over chance.** Chance feeds decisions; it does not replace them.
 3. **Stop points.** A session can end cleanly, and stopping costs nothing.
 4. **No compulsion loops.** No daily-login pressure, no fear of missing out and no
@@ -117,11 +128,13 @@ Apply them to every proposal:
    where the game decides what happens and where it shows it.
 2. **Map the loops.** List the core loop (seconds), the mid loop (minutes) and the long loop
    (a session). Mark each reward, choice, random draw and wait on them, with its period.
-3. **Score each principle 0 to 3.** For each one, write what the game already does, with
-   file references, and what is missing. Most mature games score high on some; the gaps
-   are where the fun is.
+3. **Score each principle 0 to 3:** 0 is absent or crosses the line, 1 is weak, 2 is solid, 3
+   is a strength. For each one, write what the game already does, with file references, and
+   what is missing. Most mature games score high on some; the gaps are where the fun is.
 4. **Propose.** For each gap, write a change: the principle, the emotion it adds, the
-   mechanic, where it goes in the code, and how a test or playtest proves it.
+   mechanic, where it goes in the code, and how a test or playtest checks it. Then try to
+   break it: remove it, push it to the extreme, and imagine its hundredth repeat. Name the
+   result that would prove it wrong, and drop it if it only works by hiding something.
 5. **Rank by impact.** Impact is how often a player meets it times how strongly they feel
    it, divided by the cost to build and balance. Check the guardrails. Prefer changes
    that make a moment players already have louder before new systems.
@@ -136,5 +149,5 @@ Apply them to every proposal:
 |---|---|---|---|---|---|---|
 | 1 | ... | near wins | hope | every wave x strong | small | high |
 
-Then, per proposal: what the player sees, what the code does, how it is checked, and the
-guardrail it could trip and why it does not.
+Then, per proposal: what the player sees, what the code does, how it is checked, what result
+would prove it wrong, and the guardrail it could trip and why it does not.
