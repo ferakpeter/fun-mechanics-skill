@@ -14,6 +14,9 @@ against them is in `skills/fun-mechanics/references/research.md`.
 | Near wins | hope | true progress shown, close calls called out, pity timers |
 | Size of winnings | the jackpot | rare run-changing rewards on top of dependable ones |
 
+Six supporting mechanics cover what the principles leave out: curiosity, visible goals, useful
+failure, interdependence, comebacks and identity.
+
 ## Install
 
 1. Clone the repository.

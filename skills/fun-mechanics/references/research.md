@@ -1,9 +1,9 @@
 # Research notes
 
-The evidence behind the six principles, and where it is weak. Much of the near-miss and
-illusion-of-control evidence comes from casino gaming and lottery tasks, not video games.
-The video-game studies test one game each, so treat them as reasons to run a playtest, not
-as proof.
+The evidence behind the six principles and the supporting mechanics, and where it is weak.
+Much of the near-miss and illusion-of-control evidence comes from casino gaming and lottery
+tasks, not video games. Most of the video-game experiments test one game each, so treat them
+as reasons to run a playtest, not as proof.
 
 ## Sabotage test: what survives
 
@@ -144,6 +144,39 @@ Sources:
 - https://doi.org/10.1145/3613904.3642656
 - https://web.cs.wpi.edu/~claypool/papers/csgo-net-local-21/paper.pdf
 - https://scitepress.org/publishedPapers/2024/124614/pdf/index.html
+
+## Supporting mechanics
+
+The same sabotage question applies: what would make each one fail?
+
+| Mechanic | Evidence for it | What weakens it |
+|---|---|---|
+| Curiosity | Kao and colleagues (2024, n = 1,699): curiosity was the strongest predictor of enjoyment and the only one of play time. Tang and Kirman (2024), a survey of 482 players: they favour a balance of uncertainty and expected reward | The first tested action feedback, not exploration. The second is self-report |
+| Visible goals | Kivetz, Urminsky and Zheng (2006): effort rose near a reward and dropped just after it. Nunes and Drèze (2006): a head start raised completion | Both studied reward schemes such as loyalty cards, not games. The head start worked even when it was an illusion, which is why the skill forbids inventing one |
+| Useful failure | Foch and Kirman (2021), 244 players: failure is valued as a chance to learn, as a social moment and for its emotion | Players described failures they liked. In a 72-person platformer study (2021), respawn rules had mixed effects and suited different player types |
+| Interdependence | Harris and Hancock (2019), two studies: different roles and tighter dependence can raise the sense of connection | One prototype game. Not shown to hold for strangers online |
+| Comebacks | Gonçalves and colleagues (2024): players accepted help that made a comeback possible but not certain, and disliked losing control | Eight pairs playing one racing prototype |
+| Identity | Birk and colleagues (2016), 126 players: identifying with the avatar went with more enjoyment, effort and time played | One endless runner. Identification was measured, so cause is less certain |
+
+- Points, levels and leaderboards: Mekler and colleagues (2017) found that they raised the
+  amount of work done in an image-tagging task, but not competence or intrinsic motivation.
+- Players differ. Hamari and Tuunanen (2014) merged earlier player typologies into seven
+  dimensions, among them achievement, exploration, sociability, domination and immersion. Ask
+  who the game is for before choosing a mechanic.
+- The concrete examples and the lines in `SKILL.md` are design judgement, not findings.
+
+Sources:
+- https://doi.org/10.1145/3613904.3642656
+- https://eprints.whiterose.ac.uk/210197/
+- https://business.columbia.edu/sites/default/files-efs/pubfiles/1200/goalgradient.pdf
+- https://doi.org/10.1086/500480
+- https://eprints.whiterose.ac.uk/176162/
+- https://doi.org/10.1109/cog52621.2021.9618894
+- https://doi.org/10.1145/3290605.3300239
+- https://techandpeople.github.io/downloads/2024_chi_balancing.pdf
+- https://doi.org/10.1145/2858036.2858062
+- https://glassmanlab.seas.harvard.edu/annotated_works/mekler17.pdf
+- https://todigra.org/index.php/todigra/article/view/1697
 
 ## The source principles
 
