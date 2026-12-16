@@ -20,9 +20,10 @@ failure, interdependence, comebacks and identity.
 ## Install
 
 1. Clone the repository.
-2. Link the skill into your skills folder:
+2. From the repository folder, link the skill into your skills folder:
 
 ```sh
+mkdir -p ~/.claude/skills
 ln -s "$PWD/skills/fun-mechanics" ~/.claude/skills/fun-mechanics
 ```
 

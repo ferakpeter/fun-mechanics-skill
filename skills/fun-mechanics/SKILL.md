@@ -1,6 +1,6 @@
 ---
 name: fun-mechanics
-description: Audit a game against six reward-psychology principles (simple rules, illusion of control, frequency, short odds, near wins, size of winnings), and propose ranked improvements. Use when asked to make a game more fun, more exciting, more motivating or "stickier", to review its reward loops, loot, pacing or feedback, or to plan gameplay improvements.
+description: Audit a game against six reward-psychology principles (simple rules, illusion of control, frequency, short odds, near wins, size of winnings), check supporting mechanics (curiosity, visible goals, useful failure, interdependence, comebacks, identity), and propose ranked improvements. Use when asked to make a game more fun, more exciting, more motivating or "stickier", to review its reward loops, loot, pacing, feedback, progression or co-op play, or to plan gameplay improvements.
 ---
 
 # Fun mechanics
@@ -30,7 +30,7 @@ mechanic that gives that emotion, and the line not to cross.
   - Show the player true information they can act on: what the next wave is, what a site
     holds, what killed them, their best run. Real history and real forecasts, never
     invented patterns.
-  - Every number on screen answers a decision the player makes.
+  - Every number that stays on screen informs a decision the player makes.
   - Keep the rules simple and the outcome uncertain. An easy, lopsided win feels competent
     but tends to be less fun than a close one.
 - **Line:** never show history that implies a pattern in independent random draws.
@@ -38,7 +38,7 @@ mechanic that gives that emotion, and the line not to cross.
 ### 2. Illusion of control becomes real control
 
 - **Casino:** a stop button on a reel that is already decided. Picking numbers.
-- **Emotion:** agency, "my choice made this happen."
+- **Emotion:** agency. "My choice made this happen."
 - **Mechanics:**
   - Give the player the choice at the moment of chance: pick one of three rewards, reroll
     at a price, choose which door, which chest, which risk. Keep the options few, and
@@ -107,17 +107,17 @@ mechanic that gives that emotion, and the line not to cross.
     player choose to wager (health, time, gold, safety) for more.
   - Celebrate the big win in proportion: its own sound, light, a name in the feed, the team
     told. A jackpot nobody sees is not one.
-- **Line:** no real-money stakes and no prizes bought. The wager is in-game only.
+- **Line:** no real-money stakes and no prizes for sale. The wager is in-game only.
 
 ## Six supporting mechanics
 
-The six principles come from the casino, which has little use for learning, friendship or
-self-expression. These mechanics cover that ground. Use the ones that fit the game; no game
-needs them all.
+The six principles come from the casino, so they leave out much of what games do well, such as
+learning, teamwork and self-expression. These mechanics fill some of the gaps. Use the ones
+that fit the game; no game needs them all.
 
 ### Curiosity: a question the player wants answered
 
-- **Emotion:** "what is in there?"
+- **Emotion:** "What is in there?"
 - **Mechanics:** show part of the answer: a silhouette on the map, a locked door with light
   behind it, an item whose use is not yet clear. Let items combine in ways the player can
   discover. Give enough clues that the player believes the answer can be found.
@@ -125,7 +125,7 @@ needs them all.
 
 ### Visible goals: the last stretch pulls
 
-- **Emotion:** drive, "almost there."
+- **Emotion:** drive. "Almost there."
 - **Mechanics:** show the distance to the next goal, and split a long goal into steps. Effort
   tends to drop just after a reward, so have the next goal in sight, unless the pacing calls
   for a rest.
@@ -134,15 +134,15 @@ needs them all.
 
 ### Useful failure: losing teaches something
 
-- **Emotion:** determination, "I know what to do now."
+- **Emotion:** determination. "I know what to do now."
 - **Mechanics:** show what killed the player and what could have been done. Make the retry
   quick. Match what is lost to the audience: a checkpoint for some, a whole run for others, or
   let the player choose.
-- **Line:** no death the player could not have seen coming, and no paid way out of it.
+- **Line:** the player could have seen every death coming, and there is no paid way out of one.
 
 ### Interdependence: the team needs each player
 
-- **Emotion:** belonging, "we did that."
+- **Emotion:** belonging. "We did that."
 - **Mechanics:** give players different roles, information or tools that only work together:
   one marks, one strikes; one holds the door, one carries. Vary who depends on whom, and when.
 - **Line:** no player is left with nothing to do, and no guilt for logging off. Test it with
@@ -154,8 +154,8 @@ needs them all.
 - **Mechanics:** give the trailing player an opportunity they must use well, such as a riskier
   route or a stronger tool, and let them choose when to use it. Make it part of the rules
   from the start.
-- **Line:** a comeback is possible, never guaranteed. Do not take control away from the leader,
-  and do not hide the help in a competitive game.
+- **Line:** a comeback is possible, never guaranteed. Do not take control away from any
+  player, and do not hide the help in a competitive game.
 
 ### Identity: this one is mine
 
@@ -176,7 +176,7 @@ Apply them to every proposal:
 2. **Skill and choice over chance.** Chance feeds decisions; it does not replace them.
 3. **Stop points.** A session can end cleanly, and stopping costs nothing.
 4. **No compulsion loops.** No daily-login pressure, no fear of missing out and no
-   auto-play.
+   auto-play that keeps a session going without the player.
 5. **Fun for the group.** In co-op, a reward that one player gets should be visible to the
    others and, where it fits, shared.
 
@@ -187,9 +187,10 @@ Apply them to every proposal:
 2. **Map the loops.** List the core loop (seconds), the mid loop (minutes) and the long loop
    (a session). Mark each reward, choice, random draw and wait on them, with its period.
 3. **Score each principle 0 to 3:** 0 is absent or crosses the line, 1 is weak, 2 is solid, 3
-   is a strength. For each one, write what the game already does, with file references, and
-   what is missing. Most mature games score high on some; the gaps are where the fun is. Then
-   note which supporting mechanics the game uses and which would suit it. Do not score them.
+   is a strength. Say which kind of 0 it is. For each principle, write what the game already
+   does, with file references, and what is missing. Most mature games score high on some; look
+   for improvements in the gaps. Then note which supporting mechanics the game uses and which
+   would suit it. Do not score them.
 4. **Propose.** For each gap, write a change: the principle or supporting mechanic, the
    emotion it adds, what changes, where it goes in the code, and how a test or playtest
    checks it. Then try to break it: remove it, push it to the extreme, and imagine its

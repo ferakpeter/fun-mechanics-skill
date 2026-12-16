@@ -18,7 +18,7 @@ experiment on a game.
 | Frequency | Keep adding rewards and choices | **Unproven.** No study found here sets an ideal cadence | Loop periods are starting points to tune |
 | Short odds | Turn feedback up to the extreme | **Breaks.** No juice and extreme juice both did worse than medium and high | Clear, graded feedback with a ceiling |
 | Near wins | Stage near misses, or repeat them | **Contested.** They raise the reported urge to play, and frustration; effects on actual persistence often fail to replicate | Real ones only, pointing at something to improve |
-| Size of winnings | Widen the gap between small and big rewards | **Breaks.** Players preferred fixed rewards once the variable range grew too wide | The jackpot sits on top of dependable rewards |
+| Size of winnings | Widen the gap between small and big rewards | **Breaks.** Players preferred a fixed reward once half the draws or more paid nothing | The jackpot sits on top of dependable rewards |
 
 ## Motivation: Self-Determination Theory
 
@@ -71,8 +71,8 @@ Sources:
 ## Variable rewards and near misses
 
 - Kao (2012), a Princeton master's thesis with 1,459 online participants: rewards of 5 to 15
-  points were chosen over a fixed 10. The preference vanished when rewards were spread
-  evenly from 0 to 20, and reversed when they were either 0 or 20, or 0 or 50.
+  points were chosen more often than a fixed 10. The preference vanished when rewards were
+  spread evenly from 0 to 20, and reversed when they were either 0 or 20, or 0 or 50.
 - Clark and colleagues (2009), on a simplified slot machine: near misses were less pleasant
   than full misses but raised the desire to play, only when the player had set up the bet.
 - Larche, Musielak and Dixon (2017), 60 Candy Crush players: near misses were more arousing
@@ -81,7 +81,7 @@ Sources:
   measured the urge, not whether players carried on.
 - Pisklak, Yong and Spetch (2020) reviewed the slot-machine evidence, found it inconsistent,
   and found no effect on persistence in their own tests with pigeons and people.
-- A study of 40 people in a cycling video game (published online in 2019) found narrow losses
+- Finserås and colleagues (2019), 40 people playing a cycling video game: narrow losses were
   more boring and less exciting than big wins. That compares a loss with a win, so it does
   not show whether a near miss beats an ordinary loss.
 - Critics of exploitative design call the near miss an illusory reward when it is paired with
@@ -131,8 +131,9 @@ Sources:
   enjoyment, motivation and performance than one with medium or high juice.
 - Kao and colleagues (2024, n = 1,699): feedback tied to success raised curiosity and
   competence. Amplified feedback lowered them, perhaps because it hid cause and effect.
-- 100 ms is a ceiling, not a target. Delay can hurt aiming at fast targets from about 50 ms,
-  while slower targets tolerate about 150 ms (work cited by Liu and colleagues, 2021).
+- 100 ms is a rule of thumb, and a ceiling, not a target. Delay can hurt aiming at fast
+  targets from about 50 ms, while slower targets tolerate about 150 ms (work cited by Liu and
+  colleagues, 2021).
 - There is no agreed length for hit-stop. In one small study (about 16 players, in VR)
   comfortable hit-stops averaged 0.37 to 0.39 seconds and turned unpleasant near 0.55. Tune it
   to the pace of the game.
@@ -181,5 +182,6 @@ Sources:
 ## The source principles
 
 The six principles are simple rules, illusion of control, frequency of the game, short odds,
-near wins and size of winnings. This skill keeps the emotion of each and drops the deception;
+near wins and size of winnings. They come from a summary of how casino gaming causes harm, not
+from a theory of game design. This skill keeps the emotion of each and drops the deception;
 see the guardrails in `SKILL.md`.
