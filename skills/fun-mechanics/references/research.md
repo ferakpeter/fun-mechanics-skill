@@ -207,7 +207,20 @@ needs a real loss; judge the proposals as a set; removing is a result too.
 
 Measured with bots over 12 hard games of 12 waves: 8.5 waves held before the change, 8.4 with
 everything but the wounds, 7.2 with them. A first look at single games suggested a collapse; it
-was mostly noise. Lowering the cap from three wounds to two did not help (6.8).
+was mostly noise. Lowering the cap from three wounds to two did not help (6.8). The bots' order
+of actions changed a little after these runs, and the 12 games were not played again.
+
+What the late checks added:
+
+- On the easy setting, which has no wounds, bots failed the radio rescue in 2 of 4 games. A trace
+  showed the callers killed on the way, not stuck. After the deeper search was moved below
+  defending, reviving and the rescue in the bots' order, 7 of 8 games got someone out (main
+  branch: 8 of 8).
+- The long mixed run lost four games. The main branch lost three of the same four, but two of
+  them in waves 9 and 12, where the new version fell in wave 5. "Main loses it too" was true and
+  hid a real cost.
+- Two older tests assumed full health after a revive. A lasting cost breaks assumptions like
+  that all over a game, so search for them.
 
 Not shown yet: that players find the second version more fun. It was judged by its owner's brief
 and by bots, not by a playtest with people.

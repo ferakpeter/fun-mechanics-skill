@@ -212,8 +212,7 @@ that fit the game; no game needs them all.
   be rationed.
 - **Line:** cap it, always leave a way out, and scale it with the difficulty. Measure that a
   team already losing is pressed and not finished: a death spiral is no fun in any tone.
-  When bots do the measuring, first teach them to use the cure, and play the same seeds with
-  the change off as well: single games are too noisy to judge by.
+  "Measuring with bots" below says how.
 
 Treat points, levels and leaderboards with care. They can make players do more without making
 them enjoy it more. Use them to report something the player already cares about.
@@ -261,6 +260,23 @@ Apply them to every proposal:
    - Count what it adds to the screen and the feed in a busy minute, not in a demo.
 7. **Report.** Give the ranked table, the top proposals in detail, and which ones to build
    first. Build only after the owner agrees, unless the request already said to.
+
+## Measuring with bots
+
+Bots show whether a change breaks the balance. They cannot show whether it is fun or
+frightening; only people can.
+
+- Teach the bots the whole change first: use the new option, pay for the cure, and sometimes
+  let a choice run out, so that path is played too.
+- Put survival before greed in what they do. A bot that searches for loot while its team is
+  being overrun makes the change look harsher than it is.
+- Play the same seeds with the change, without it, and on the main branch. Single games are too
+  noisy to judge by, and some seeds are lost before the change too.
+- Compare how far each game got as well as who won. A seed lost either way can still be lost
+  much sooner.
+- Look at the other goals too, such as the escape or a rescue: a lasting cost can break them
+  while the average hardly moves. Trace a failed game before you blame a rule.
+- Measure again after the last change to the rules or the bots, or say that the numbers are older.
 
 ## Output template
 
