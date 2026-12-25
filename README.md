@@ -14,8 +14,11 @@ against them is in `skills/fun-mechanics/references/research.md`.
 | Near wins | hope | true progress shown, close calls called out, pity timers |
 | Size of winnings | the jackpot | rare run-changing rewards on top of dependable ones |
 
-Six supporting mechanics cover what the principles leave out: curiosity, visible goals, useful
-failure, interdependence, comebacks and identity.
+Eight supporting mechanics cover what the principles leave out: curiosity, visible goals, useful
+failure, interdependence, comebacks, identity, scarcity and lasting consequences.
+
+The skill settles the game's tone before it proposes anything. A survival or horror game gets
+quieter, costlier versions of the same ideas, not banners and jackpots.
 
 ## Install
 

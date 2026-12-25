@@ -179,6 +179,39 @@ Sources:
 - https://glassmanlab.seas.harvard.edu/annotated_works/mekler17.pdf
 - https://todigra.org/index.php/todigra/article/view/1697
 
+## Field notes
+
+What happened when the skill was used on a real game. One case each, so evidence of how the
+skill goes wrong, not of what players in general like.
+
+### A co-op wave defense with a survival theme (2026)
+
+The first pass followed the skill to the letter: a jackpot banner and light column, find
+colours, a kill streak, a boss health bar, hit-stop, live close-call notes, a choice of two
+weapons with the other left for the team, and "push your luck" with its odds on the prompt. All
+of it was honest and tested. The owner liked the intentions and turned down the tone: the game is
+meant to be hard survival with fear and scarce resources, and it already told the team
+everything. They had also said earlier that the double loot was too easy.
+
+| First version | What was wrong | After |
+|---|---|---|
+| choice of two, other left for the team | two weapons from one find | the other is lost |
+| push your luck, better odds, odds shown | a slot machine, and more loot | search deeper: loud, no bonus, often nothing |
+| close calls noted live | noise in a feed already full | two lines in the end report |
+| shake and hit-stop on the player's blows | celebrates power | shake only for what threatens the player |
+| banner, streak, boss bar, find colours | takes the fear out | removed |
+| no lasting cost for going down | nothing to be afraid of | wounds that a medkit treats |
+
+Lessons, now in `SKILL.md`: settle the tone first; look at what is already announced; a choice
+needs a real loss; judge the proposals as a set; removing is a result too.
+
+Measured with bots over 12 hard games of 12 waves: 8.5 waves held before the change, 8.4 with
+everything but the wounds, 7.2 with them. A first look at single games suggested a collapse; it
+was mostly noise. Lowering the cap from three wounds to two did not help (6.8).
+
+Not shown yet: that players find the second version more fun. It was judged by its owner's brief
+and by bots, not by a playtest with people.
+
 ## The source principles
 
 The six principles are simple rules, illusion of control, frequency of the game, short odds,

@@ -1,6 +1,6 @@
 ---
 name: fun-mechanics
-description: Audit a game against six reward-psychology principles (simple rules, illusion of control, frequency, short odds, near wins, size of winnings), check supporting mechanics (curiosity, visible goals, useful failure, interdependence, comebacks, identity), and propose ranked improvements. Use when asked to make a game more fun, more exciting, more motivating or "stickier", to review its reward loops, loot, pacing, feedback, progression or co-op play, or to plan gameplay improvements.
+description: Audit a game against six reward-psychology principles (simple rules, illusion of control, frequency, short odds, near wins, size of winnings), check supporting mechanics (curiosity, visible goals, useful failure, interdependence, comebacks, identity, scarcity, lasting consequences), and propose ranked improvements. Use when asked to make a game more fun, more exciting, more motivating or "stickier", to review its reward loops, loot, pacing, feedback, progression or co-op play, or to plan gameplay improvements.
 ---
 
 # Fun mechanics
@@ -14,6 +14,36 @@ against them and ranks what to change.
 The principles are design heuristics, not laws. `references/research.md` has the sources and
 shows where the evidence is weak or contested. Read it before you use research to justify a
 proposal.
+
+## Tone first
+
+Settle what the game wants the player to feel before you score or propose anything. The six
+principles come from the casino, and taken at face value they push every game toward a party:
+banners, streaks, jackpots, more loot. That suits an arcade game and ruins a survival, horror
+or simulation game, where the fun is dread, scarcity and relief.
+
+1. Write the fantasy in one sentence, in the owner's words ("a few people, short of everything,
+   trying to live until morning"). Ask when the docs don't say it.
+2. Name the feelings it wants and the ones it must not cause. Fear and scarcity are lost to
+   feeling rich, safe or celebrated.
+3. List how the game already tells players what happens: feed, notes, sounds, chat, markers.
+   New feedback goes through those, at their volume, or replaces something.
+4. Read what the owner has already turned down or corrected. A past "that is too easy" outranks
+   any principle here.
+
+Then translate each principle into that tone:
+
+| Principle | In an arcade game | In a survival or horror game |
+|---|---|---|
+| Simple rules | show odds, history, boss health | show what a person there could see or hear; the rest is found out by trying |
+| Control | pick one of three rewards | take one, and lose the other for good |
+| Frequency | rewards every few seconds | quiet, dread, a burst, then relief; the calm is content |
+| Short odds | hit-stop and shake on your own blows | shake and sound for what threatens you, not for your power |
+| Near wins | call out the close call as it happens | tell it afterwards, in the end report |
+| Winnings | banner, light, jackpot sound | a plain line; the find matters because everything else is short |
+
+"Show no odds" is honest. Showing false odds is not. A game may keep its rules quiet for the
+sake of tension, as long as nothing it does say is untrue.
 
 ## The six principles as mechanics
 
@@ -88,7 +118,8 @@ mechanic that gives that emotion, and the line not to cross.
     next tier, a boss on its last sliver, the wave they nearly survived.
   - Say what would have closed the gap. A near miss also frustrates, so it needs a next step.
   - Close calls the player lived through: a clutch revive, a kill on 1 HP, a base saved at
-    5%. Call them out; they are the stories players retell.
+    5%. They are the stories players retell. Say them at once in a loud game, at the end in a
+    tense one: a team one hit from losing does not need to be told that it was exciting.
   - Pity timers and bad-luck protection: a streak of poor finds raises the odds of a good
     one, so a bad run has an end. Any odds shown include the raise.
 - **Line:** a near win must be real. Never stage a fake "almost" in a random draw. In a
@@ -105,14 +136,14 @@ mechanic that gives that emotion, and the line not to cross.
     Players remember the run where it happened.
   - The size of the reward grows with the risk chosen: far, guarded, noisy, timed. Let the
     player choose to wager (health, time, gold, safety) for more.
-  - Celebrate the big win in proportion: its own sound, light, a name in the feed, the team
-    told. A jackpot nobody sees is not one.
+  - Mark the big win in proportion to the game's tone: its own sound and light in an arcade
+    game, one line in the feed in a quiet one. Check first what the game already announces.
 - **Line:** no real-money stakes and no prizes for sale. The wager is in-game only.
 
-## Six supporting mechanics
+## Eight supporting mechanics
 
 The six principles come from the casino, so they leave out much of what games do well, such as
-learning, teamwork and self-expression. These mechanics fill some of the gaps. Use the ones
+learning, teamwork, self-expression and fear. These mechanics fill some of the gaps. Use the ones
 that fit the game; no game needs them all.
 
 ### Curiosity: a question the player wants answered
@@ -164,6 +195,26 @@ that fit the game; no game needs them all.
   looks and in play style. Show it at the big moments, and to the team.
 - **Line:** no pressure to buy looks, and no strength for sale.
 
+### Scarcity: every find is also a loss
+
+- **Emotion:** weight. "I can't have both."
+- **Mechanics:** let a choice close the other door: take one weapon and the other is gone, heal
+  now or carry the medkit further. Make the desperate option cost something the player can feel,
+  such as noise or time in the open, and let it often come up empty.
+- **Line:** check that the "choice" does not quietly add supply. If the option not taken goes to
+  a teammate, two finds came out of one, and the game got easier.
+
+### Lasting consequences: a mistake that stays with you
+
+- **Emotion:** fear of the next one, and relief when it is mended.
+- **Mechanics:** a setback that outlives the moment, such as a wound that keeps part of your
+  health until it is treated. Give an existing resource a second use as the cure, so it has to
+  be rationed.
+- **Line:** cap it, always leave a way out, and scale it with the difficulty. Measure that a
+  team already losing is pressed and not finished: a death spiral is no fun in any tone.
+  When bots do the measuring, first teach them to use the cure, and play the same seeds with
+  the change off as well: single games are too noisy to judge by.
+
 Treat points, levels and leaderboards with care. They can make players do more without making
 them enjoy it more. Use them to report something the player already cares about.
 
@@ -177,13 +228,13 @@ Apply them to every proposal:
 3. **Stop points.** A session can end cleanly, and stopping costs nothing.
 4. **No compulsion loops.** No daily-login pressure, no fear of missing out and no
    auto-play that keeps a session going without the player.
-5. **Fun for the group.** In co-op, a reward that one player gets should be visible to the
-   others and, where it fits, shared.
+5. **Fun for the group.** In co-op, tell the team what changes what they do next. Tell the rest
+   (what killed you, what you picked, that you found nothing) only to the player concerned.
 
 ## Auditing a game
 
-1. **Ground.** Read the project's own rules first (`CLAUDE.md`, the design docs). Find
-   where the game decides what happens and where it shows it.
+1. **Ground.** Read the project's own rules first (`CLAUDE.md`, the design docs). Settle the
+   tone ("Tone first"). Find where the game decides what happens and where it shows it.
 2. **Map the loops.** List the core loop (seconds), the mid loop (minutes) and the long loop
    (a session). Mark each reward, choice, random draw and wait on them, with its period.
 3. **Score each principle 0 to 3:** 0 is absent or crosses the line, 1 is weak, 2 is solid, 3
@@ -198,13 +249,22 @@ Apply them to every proposal:
    by hiding something.
 5. **Rank by impact.** Impact is how often a player meets it times how strongly they feel
    it, divided by the cost to build and balance. Check the guardrails. Prefer changes
-   that make a moment players already have louder before new systems.
+   that sharpen a moment players already have before new systems. Sharper is not louder:
+   often it means a higher price, or less said.
 6. **Respect the design.** A game's pillars come first. A proposal that breaks a stated
-   pillar (pace, readability, risk for reward) is dropped or reshaped.
+   pillar (pace, readability, tone, risk for reward) is dropped or reshaped.
+   - Read the proposals together, not one by one. Ten small celebrations make a loud game.
+   - For each, ask: does it make the player richer, safer or more applauded? In a tense game,
+     turn it round until it costs something, or drop it.
+   - Use words from the game's world. "Search deeper" belongs there; "push your luck",
+     "jackpot" and odds in percent belong to the casino.
+   - Count what it adds to the screen and the feed in a busy minute, not in a demo.
 7. **Report.** Give the ranked table, the top proposals in detail, and which ones to build
    first. Build only after the owner agrees, unless the request already said to.
 
 ## Output template
+
+Start with the tone in one sentence, then what you would remove, then the table.
 
 | # | Change | Principle or mechanic | Emotion | Reach x strength | Cost | Impact |
 |---|---|---|---|---|---|---|
